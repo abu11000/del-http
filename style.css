@@ -1,0 +1,14 @@
+.box{
+    display: flex;
+    justify-content: space-around;
+ 
+     
+  
+     gap: 10px;
+}
+
+.card{
+    width: 150px;
+    height: 200px;
+    background-color: red;
+}
